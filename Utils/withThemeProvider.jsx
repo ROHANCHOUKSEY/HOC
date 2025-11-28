@@ -1,4 +1,4 @@
-const withUser = (Component) => {
+const withThemeProvider = (Component) => {
     return function user(props){
         return (
             <>  
@@ -8,4 +8,4 @@ const withUser = (Component) => {
     }
 }
 
-export default withUser;   
+export default withThemeProvider;   
