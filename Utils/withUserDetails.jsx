@@ -8,4 +8,4 @@ const withUser = (Component) => {
     }
 }
 
-export default withUser; 
+export default withUser;   
